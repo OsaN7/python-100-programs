@@ -1,4 +1,30 @@
 # python-100-programs
 
-100 small Python programs, from beginner to intermediate.
-Each file in `programs/` is a standalone script: run it with `python3 programs/001_hello_name.py`.
+100 small, standalone Python programs, from beginner to intermediate.
+Each file in `programs/` runs on its own with no setup (except 100, which needs Flask).
+
+## How to run
+
+    python3 programs/002_fizzbuzz.py
+
+## What's inside
+
+| Programs | Topic | Examples |
+|----------|-------|----------|
+| 001-010 | Basics | FizzBuzz, palindrome, prime checker, calculator |
+| 011-025 | Strings | Caesar cipher, anagram checker, pig latin, compression |
+| 026-045 | Numbers and math | GCD/LCM, Roman numerals, quadratic solver, Pascal's triangle |
+| 046-065 | Lists and data structures | Sorting, binary search, stack, queue, linked list |
+| 066-080 | Files and text | CSV/JSON, log analyzer, todo app, duplicate file finder |
+| 081-090 | Games | Hangman, tic-tac-toe, blackjack-lite, text snake |
+| 091-100 | Small projects | Weather API, chatbot, habit tracker, Markdown to HTML, Flask app |
+
+## Notes
+
+- Programs that save data (todo, notes, diary, contacts, expenses, habits) store it in hidden files in your home folder, never inside this repo.
+- File tools (`070_file_organizer.py`, `080_bulk_rename.py`) only print a plan unless you pass `--apply`.
+- Program 100 needs Flask: `pip install flask`.
+
+## How it was built
+
+Commits were created with [ai-autocommit](https://github.com/YOUR-USERNAME/ai-autocommit), a local tool that writes commit messages with a free Ollama model.
