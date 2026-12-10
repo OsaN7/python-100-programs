@@ -1,0 +1,6 @@
+numbers = list(range(1, 11))
+squares = list(map(lambda x: x ** 2, numbers))
+evens = list(filter(lambda x: x % 2 == 0, numbers))
+print("Squares:", squares)
+print("Evens:", evens)
+print("Sorted by last digit:", sorted(squares, key=lambda x: x % 10))
