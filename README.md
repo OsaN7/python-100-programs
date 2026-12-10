@@ -28,3 +28,12 @@ Each file in `programs/` runs on its own with no setup (except 100, which needs 
 ## How it was built
 
 Commits were created with [ai-autocommit](https://github.com/OsaN7/ai-autocommit), a local tool that writes commit messages with a free Ollama model.
+
+## Part 2: Intermediate (101-130)
+
+| Programs | Topic | Examples |
+|----------|-------|----------|
+| 101-105 | Object-oriented programming | Bank account, shapes, vector math, inheritance |
+| 106-112 | Pythonic features | Decorators, generators, context managers, dataclasses, memoization |
+| 113-121 | Algorithms | Sorting, BST, Tower of Hanoi, N-Queens, permutations, BFS |
+| 122-130 | Graphs, DP and utilities | DFS, Dijkstra, LCS, knapsack, regex, spiral matrix |
