@@ -1,0 +1,6 @@
+bill = float(input("Bill amount: "))
+tip_percent = float(input("Tip %: "))
+people = int(input("Split between how many people? "))
+total = bill * (1 + tip_percent / 100)
+print(f"Total: {total:.2f}")
+print(f"Each person pays: {total / people:.2f}")
