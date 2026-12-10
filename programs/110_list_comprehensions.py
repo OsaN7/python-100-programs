@@ -1,0 +1,5 @@
+print([x ** 2 for x in range(10)])
+print([x for x in range(30) if x % 3 == 0])
+print({word: len(word) for word in ["python", "git", "commit"]})
+print([(x, y) for x in range(3) for y in range(3) if x != y])
+print({c for c in "mississippi"})
