@@ -27,4 +27,4 @@ Each file in `programs/` runs on its own with no setup (except 100, which needs 
 
 ## How it was built
 
-Commits were created with [ai-autocommit](https://github.com/YOUR-USERNAME/ai-autocommit), a local tool that writes commit messages with a free Ollama model.
+Commits were created with [ai-autocommit](https://github.com/OsaN7/ai-autocommit), a local tool that writes commit messages with a free Ollama model.
