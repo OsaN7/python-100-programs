@@ -37,3 +37,13 @@ Commits were created with [ai-autocommit](https://github.com/OsaN7/ai-autocommit
 | 106-112 | Pythonic features | Decorators, generators, context managers, dataclasses, memoization |
 | 113-121 | Algorithms | Sorting, BST, Tower of Hanoi, N-Queens, permutations, BFS |
 | 122-130 | Graphs, DP and utilities | DFS, Dijkstra, LCS, knapsack, regex, spiral matrix |
+
+## Part 3: Algorithms and projects (131-180)
+
+| Programs | Topic | Examples |
+|----------|-------|----------|
+| 131-140 | Strings and text | Longest palindrome, Levenshtein distance, Morse code, slugify |
+| 141-150 | Data structures | Min-heap, trie, LRU cache, hash table, union-find, matrix class |
+| 151-160 | Math and numbers | Sieve, modular exponent, base converter, Monte Carlo pi, happy numbers |
+| 161-170 | Dynamic programming and graphs | Coin change, LIS, Kadane, topological sort, flood fill, sudoku validator |
+| 171-180 | Small projects | Password strength, text adventure, ATM, expression evaluator, CLI todo |
