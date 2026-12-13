@@ -57,3 +57,13 @@ Commits were created with [ai-autocommit](https://github.com/OsaN7/ai-autocommit
 | 201-210 | Text and regex | Date extraction, template engine, log parser, text diff |
 | 211-220 | Simulations | Bank queue, Game of Life, birthday paradox, Monty Hall |
 | 221-230 | Utilities | Folder size report, rate limiter, event emitter, state machine |
+
+## Part 5: Puzzles, data analysis and design patterns (231-280)
+
+| Programs | Topic | Examples |
+|----------|-------|----------|
+| 231-240 | Array and interval puzzles | Trapping rain water, merge intervals, jump game, house robber |
+| 241-250 | Data analysis | Moving average, percentiles, regression, outliers, pivot table |
+| 251-260 | Design patterns | Singleton, observer, strategy, factory, builder, mixins |
+| 261-270 | Encoding and security basics | Base64, password hashing, Vigenere, Luhn, secure tokens |
+| 271-280 | Everyday programs | Parking fee, electricity bill, free time slots, study planner |
