@@ -47,3 +47,13 @@ Commits were created with [ai-autocommit](https://github.com/OsaN7/ai-autocommit
 | 151-160 | Math and numbers | Sieve, modular exponent, base converter, Monte Carlo pi, happy numbers |
 | 161-170 | Dynamic programming and graphs | Coin change, LIS, Kadane, topological sort, flood fill, sudoku validator |
 | 171-180 | Small projects | Password strength, text adventure, ATM, expression evaluator, CLI todo |
+
+## Part 4: Standard library, algorithms and simulations (181-230)
+
+| Programs | Topic | Examples |
+|----------|-------|----------|
+| 181-190 | Standard library tour | Counter, itertools, namedtuple, deque, reduce, argparse |
+| 191-200 | Recursion and backtracking | Subsets, N-parentheses, word search, maze BFS, sudoku solver |
+| 201-210 | Text and regex | Date extraction, template engine, log parser, text diff |
+| 211-220 | Simulations | Bank queue, Game of Life, birthday paradox, Monty Hall |
+| 221-230 | Utilities | Folder size report, rate limiter, event emitter, state machine |
